@@ -1,4 +1,3 @@
-### End of Course Project
 We can create a project at the end of the "course" that we all contribute to. Something challenging but not overly ambitious. 
 
 
