@@ -1,4 +1,4 @@
-Welcome to the Eloquent Javascript wiki!  Feel free to add more info to share w/ the group.
+Welcome to the Operation Code Eloquent Javascript Study Group wiki!  Please post any useful info to share w/ the group here!
 
 * [End-of-Course Project Ideas](End-of-Course-Project-Ideas)
 
