@@ -1,4 +1,3 @@
-# About Aaron
 ## Obligatory Military Plug
 I am a 30 year old front-end developer from Louisville, KY. I was born in Flint, MI and spent some time in Detroit before moving here around 1998. I joined the Army at 18 in 2005 as 11B Infantry, stationed in Fort Drum, N.Y for four years. I did a tour in Iraq in the lovely triangle of death, south of Baghdad. After that did a few years in the guard and got out. 
 
