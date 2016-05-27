@@ -1,0 +1,2 @@
+## About 
+I am 22 years old, and currently active duty as a corpsman in the Navy. I am trying to learn as much as I can before my transition out of the Navy, which will be in August 2016. I am hoping to find a programming bootcamp to go into post-separation. I am working through FreeCodeCamp as best as I can and researching coding bootcamps as well as degrees. Pretty interested in developing a good grasp of Javascript.
