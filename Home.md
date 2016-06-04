@@ -2,4 +2,4 @@ Welcome to the Operation Code Eloquent Javascript Study Group wiki!  Please post
 
 * [End-of-Course Project Ideas](End-of-Course-Project-Ideas)
 
-* [Study Group Schedule Ideas] (Study-Group-Schedule)
+* [Study Group Schedule] (Study-Group-Schedule)
