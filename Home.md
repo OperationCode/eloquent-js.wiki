@@ -4,3 +4,6 @@ Welcome to the Operation Code Eloquent Javascript Study Group wiki!  Please post
 
 * [Posting Chapter Exercise Solutions] (Posting-Chapter-Exercise-Solutions)
 
+* [End-of-Course Project Ideas](End-of-Course-Project-Ideas)
+
+
