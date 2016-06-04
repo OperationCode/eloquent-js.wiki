@@ -11,6 +11,3 @@ Exercise solutions can be posted either as:
   * Post the link to GitHub Issues or the Slack channel so others can review your work.  
 
   * If you're not experienced with Git/GitHub or simply don't want to create new branches/PRs, this option may be easier.
-
-#### Need help w/ a specific problem or topic from the book?
-Open a GitHub issue [here](https://github.com/OperationCode/eloquent-js/issues) with links to your code or the sections of the book that you'd like to pair on.  
