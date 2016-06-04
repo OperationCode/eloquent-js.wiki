@@ -1,4 +1,3 @@
-### Posting Chapter Exercise Solutions 
 Group members should aim to post exercise solutions by Saturday of each week.
 
 Exercise solutions can be posted either as:
