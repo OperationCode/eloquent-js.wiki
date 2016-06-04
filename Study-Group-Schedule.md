@@ -13,7 +13,7 @@ Exercise solutions can be posted either as:
 
 * Individual files in this repo:  
   * For each chapter, create a new feature branch off of `master` - ideally with your name - example: `jjhampton/chapter2-exercises`.  Also include your name in each file name, so other study group members don't accidentally overwrite your work - example: `jjhampton-ch2-ex1-triangle.js`.  Each chapter already has a directory in the repo where the exercise solutions should be saved in - example "Chapter-2-Exercises".  
-  * When your chapter-branch has been created on GitHub and all of your exercise solutions for the chapter have been committed/pushed, open a Pull Request (PR) from your chapter-branch into the `master` branch.  After reviewing your answers, another study-group member can merge it in.  While your PR is open, others can also post comments/questions on your code to the PR.  When a PR is opened / closed, an automated Slack message will be posted to the Slack channel.
+  * When your chapter-branch has been created on GitHub and all of your exercise solutions for the chapter have been committed/pushed, open a Pull Request (PR) from your chapter-branch into the `master` branch.  While your PR is open, others can also post feedback on your code to the PR comments.   After your PR is reviewed, it can be merged in / closed. When a PR is opened / closed, an automated Slack message will be posted to the Slack channel.
 
 * Links to as Gists / CodePens / JSBin / Plunkr / etc:  
   * Post the link to GitHub Issues or the Slack Channel so others can review your work.  
