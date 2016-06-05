@@ -7,7 +7,7 @@ Exercise solutions can be posted in two ways:
 
   * When your chapter-branch has been created on GitHub and all of your exercise solutions for the chapter have been committed/pushed, open a Pull Request (PR) from your chapter-branch into the `master` branch.  While your PR is open, others can also post feedback on your code as PR comments.   After your PR is reviewed, it can be merged in / closed. When a PR is opened / closed, an automated Slack message will be posted to the Slack channel.
 
-* **Links to External Code Snippets:**  
+* **Links to external code snippets:**  
   
   * Publish your code with any code-snippet sharing service - popular ones are [Gist](https://gist.github.com/), [CodePen](https://codepen.io/), [JSBin](https://jsbin.com), or [Plunker](https://plnkr.co/) 
 
