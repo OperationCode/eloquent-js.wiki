@@ -1,7 +1,14 @@
 #### Schedule:  
-We'll read through one chapter per week.
+We're aiming to read & complete one chapter every two weeks.  
+
 * Intro & Chapter 1: Completed, week of  22 - 28 May
-* Chapter 2: In-Progress, week of 29 May - 4 June
+* Chapter 2: Completed, week of 29 May - 4 June
+* Chapter 3: Completed, week of 12 - 18 June.
+* Chapter 4: Completed, week of 26 June - July 2.
+* Chapter 5: Completed, week of 17 - 23 July.
+
+
+
 
 #### Open discussion / Review / Pair-programming Night:
 Thursday nights between 9 - 11pm EST in the #eloquent-javascript Slack channel.  Feel free to stop by and help each other w/ problems or just chat Javascript!
