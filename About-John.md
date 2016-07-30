@@ -13,5 +13,5 @@ I was lucky to work with and share a common purpose with an amazing community of
 
 * It's the language of the browser.  Wanna work in web development?  Gonna have to learn at least -some- Javascript.
 * The community is incredibly vibrant.  It seems like every day there's something new written in Javascript that you wouldn't expect.  SPA web apps, Native Apps, IOT, Node.js on the server, you name it.  You will never run out of stuff to learn with Javascript.
-* It's incredibly accessible to anyone wanting to learn to code - no need to compile or download any sspecial software other than a web browser.  You can use the console of Chrome DevTools to test out code at any time. 
+* It's incredibly accessible to anyone wanting to learn to code - no need to compile or download any special software other than a web browser.  You can use the console of Chrome DevTools to test out code at any time. 
 
